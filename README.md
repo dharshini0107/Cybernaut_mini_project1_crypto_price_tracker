@@ -1,4 +1,4 @@
-# Cybernaut_mini_project1_crypto_price_tracker
+#crypto_price_tracker
 Objective
 To automate the extraction of live cryptocurrency data for real-time monitoring and analysis.
 
